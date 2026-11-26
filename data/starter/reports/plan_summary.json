@@ -1,0 +1,32 @@
+{
+  "pairs_planned": 154,
+  "pab_rows": 8008,
+  "planned_orders": 3552,
+  "planned_orders_capped": 408,
+  "shortages": 98,
+  "shortages_in_firm_zone": 48,
+  "shortage_causes": {
+    "DATA_ISSUE": 1,
+    "DEMAND_SPIKE": 37,
+    "FORECAST_UNCERTAIN": 2,
+    "INSIDE_LEAD_TIME": 48,
+    "PRODUCTION_CONSTRAINED": 20,
+    "SUPPLIER_CONSTRAINED": 408,
+    "SUPPLY_DELAY": 5
+  },
+  "mitigation_options": 311,
+  "recommended_by_type": {
+    "ACCEPT_BACKORDER": 29,
+    "ALT_SUPPLIER": 26,
+    "EXPEDITE_PO": 13,
+    "SUBSTITUTE": 2,
+    "TRANSFER": 28
+  },
+  "issues_detected": {
+    "INBOUND_DOUBLE_COUNTED": 4,
+    "LEAD_TIME_IGNORED": 4,
+    "SUBSTITUTE_NOT_APPROVED": 4,
+    "SUPPLIER_CAPACITY_EXCEEDED": 4,
+    "UOM_MISMATCH": 4
+  }
+}

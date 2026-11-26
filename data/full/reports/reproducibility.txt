@@ -1,0 +1,27 @@
+Reproducibility check: scale=full seed=20261022
+file | rows_run_a | rows_run_b | sha256_run_a | match
+ground_truth/ground_truth.csv | 100 | 100 | 5cd64c156033db7df92f7e1bf2044df056332c2b2b394e09434978c0b706d972 | YES
+input/bom.csv.gz | 904 | 904 | 0dca93f9d31eb50d02711f016906b3a45b584167abe130b6b6ccc10677b79baa | YES
+input/forecast_demand.csv.gz | 609960 | 609960 | 431e3d805004869b04ecd36b221ee94282805e89cf8bc55f0d26d2e1c4ae1332 | YES
+input/inventory.csv.gz | 11730 | 11730 | 4f961a99ff7defe4efe9a9bcbea3b17651e57333556546174d7366f10d0b6949 | YES
+input/lead_time.csv.gz | 20367 | 20367 | 5358b8afd48788db3c6552c24ca70c0ac22a4942b7c428c6adf16720e85ccd0c | YES
+input/location.csv.gz | 50 | 50 | 486d3644ba13e306e20b22f9469bd04a73e4ec40ddc950717e42f885a6c969ee | YES
+input/production_plan.csv.gz | 18824 | 18824 | cd8418b0dd2b1cb4d87712ffcf23915bbae30fdbf3fcc1bcc7f8dbb126be31a4 | YES
+input/purchase_order.csv.gz | 10040 | 10040 | c4105009f98a1c5828777d680b1f503ae973163fc4caebff88b0aa1377ca6fb2 | YES
+input/purchase_order_event.csv.gz | 29962 | 29962 | f8c4ea4c940838d5e6d3a3c2c23c2a61b180e914dbf2e7981f45e7529a5d39b1 | YES
+input/sku.csv.gz | 3000 | 3000 | f733e3cced3c7702482b4bf4addc7383219b9cd390a7d111907e89b522d31bb4 | YES
+input/sku_location.csv.gz | 11730 | 11730 | 72f22654b92fa8c7cfaba216f56bd6586e59ce878a6800fce55196c672c32093 | YES
+input/sku_substitute.csv.gz | 182 | 182 | b34d8bb98eef71ee1a04d1282839c50d0a1edc1635cefb426978e67469f3db7c | YES
+input/supplier.csv.gz | 500 | 500 | f8352eb1812dde0862d1ab0356c7567f57294f576625221e8618393b43c7884e | YES
+input/supplier_capacity.csv.gz | 247572 | 247572 | a1b3229fee9cc20146c119266d55a578765b4f0fed98ac91a699dd8599a0a954 | YES
+input/supplier_sku.csv.gz | 4761 | 4761 | 5c54eed341e1b427a4d4b9cd8748679c85a2e6270f4183c0e54be11bf9755e4e | YES
+input/uom_conversion.csv.gz | 6000 | 6000 | 8e17ae1ecbbe9aee2b65a2654623308ed9ab75e66eac42847506e0b94c0e35c5 | YES
+output/dependent_demand.csv | 47008 | 47008 | 6745f55c406254f63fcc46dd57c10017e45ba9dafdcabafbd981b076f6b4bf44 | YES
+output/firm_receipt.csv | 6750 | 6750 | 212802206496e04d02b9d0362ce0747fad7a7b705704c828affb0b4618fbb6d4 | YES
+output/issue_log.csv | 100 | 100 | 8abc039c32f05ca595d497042100b1eca37ec88efe6fe4a675ec79cac1ce395b | YES
+output/mitigation_option.csv | 19437 | 19437 | c1c7d9de86b4fdbecd0fb53333b64408a6cb74e48abb1be4f1fb0584e76f800f | YES
+output/pab.csv | 609960 | 609960 | d20f5efcbd48e806dbefc8c9188a5188e3fa39111d557f3f11dddc4877fbb45a | YES
+output/planned_order.csv | 282568 | 282568 | 106db1d5f73c2298ac96e4b1487dca016c3e6cd5fbe21d1dc79bdfca8047e3b4 | YES
+output/shortage.csv | 6493 | 6493 | 76c389b695b0e209a5b8ecfca35ec1557ab8f30086e239aa30ef741eb5dc9451 | YES
+output/shortage_cause.csv | 43986 | 43986 | 54e216e5eff7a877114743a760c844cd8c8812afa9e9522b880ebdf65d7b18d8 | YES
+RESULT: IDENTICAL

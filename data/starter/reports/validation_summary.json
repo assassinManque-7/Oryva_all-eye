@@ -1,0 +1,3911 @@
+{
+  "data": "data/starter",
+  "overall": "PASS",
+  "checks_run": 479,
+  "checks_failed": 0,
+  "by_category": {
+    "schema": {
+      "pass": 23,
+      "fail": 0
+    },
+    "primary_keys": {
+      "pass": 30,
+      "fail": 0
+    },
+    "duplicates": {
+      "pass": 23,
+      "fail": 0
+    },
+    "required": {
+      "pass": 149,
+      "fail": 0
+    },
+    "formats": {
+      "pass": 78,
+      "fail": 0
+    },
+    "enums": {
+      "pass": 27,
+      "fail": 0
+    },
+    "ranges": {
+      "pass": 38,
+      "fail": 0
+    },
+    "types": {
+      "pass": 14,
+      "fail": 0
+    },
+    "foreign_keys": {
+      "pass": 43,
+      "fail": 0
+    },
+    "dates": {
+      "pass": 9,
+      "fail": 0
+    },
+    "lifecycle": {
+      "pass": 8,
+      "fail": 0
+    },
+    "reconciliation": {
+      "pass": 15,
+      "fail": 0
+    },
+    "shortages": {
+      "pass": 4,
+      "fail": 0
+    },
+    "mitigations": {
+      "pass": 9,
+      "fail": 0
+    },
+    "planned_orders": {
+      "pass": 2,
+      "fail": 0
+    },
+    "labelled_anomalies": {
+      "pass": 5,
+      "fail": 0
+    },
+    "leakage": {
+      "pass": 2,
+      "fail": 0
+    }
+  },
+  "failures": [],
+  "checks": [
+    {
+      "category": "schema",
+      "check": "sku: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "sku: PK sku_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "sku: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "sku.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku.sku_name not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku.category not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "sku.category in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku.base_uom not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "sku.base_uom in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku.case_size not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "sku.case_size in [1, 500]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "sku.case_size is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku.unit_cost not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "sku.unit_cost in [0.01, 1000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku.criticality not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "sku.criticality in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku.is_manufactured not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "sku.is_manufactured in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "location: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "location: PK location_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "location: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "location.location_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "location.location_id matches ^LOC-\\d{3}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "location.location_name not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "location.location_type not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "location.location_type in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "location.region not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "location.region in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "supplier: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "supplier: PK supplier_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "supplier: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier.supplier_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "supplier.supplier_id matches ^SUP-\\d{4}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier.supplier_name not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier.region not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "supplier.region in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier.reliability_score not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "supplier.reliability_score in [0.0, 1.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "uom_conversion: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "uom_conversion: PK sku_id+from_uom unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "uom_conversion: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "uom_conversion.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "uom_conversion.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "uom_conversion.from_uom not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "uom_conversion.from_uom in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "uom_conversion.to_uom not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "uom_conversion.to_uom in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "uom_conversion.factor not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "uom_conversion.factor in [0.0001, 1000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "sku_location: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "sku_location: PK sku_id+location_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "sku_location: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku_location.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "sku_location.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku_location.location_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "sku_location.location_id matches ^LOC-\\d{3}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "sku_location.primary_supplier_id matches ^SUP-\\d{4}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "supplier_sku: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "supplier_sku: PK supplier_id+sku_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "supplier_sku: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier_sku.supplier_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "supplier_sku.supplier_id matches ^SUP-\\d{4}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier_sku.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "supplier_sku.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier_sku.is_primary not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "supplier_sku.is_primary in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier_sku.moq not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "supplier_sku.moq in [1, 10000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "supplier_sku.moq is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier_sku.unit_price not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "supplier_sku.unit_price in [0.01, 1000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier_sku.effective_from not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "supplier_sku.effective_from matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier_sku.effective_to not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "supplier_sku.effective_to matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "supplier_capacity: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "supplier_capacity: PK capacity_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "supplier_capacity: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "supplier_capacity: unique supplier_id+sku_id+week",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier_capacity.capacity_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "supplier_capacity.capacity_id matches ^CAP-\\d{7}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier_capacity.supplier_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "supplier_capacity.supplier_id matches ^SUP-\\d{4}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier_capacity.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "supplier_capacity.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier_capacity.week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "supplier_capacity.week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "supplier_capacity.capacity_qty not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "supplier_capacity.capacity_qty in [0, 1000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "supplier_capacity.capacity_qty is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "lead_time: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "lead_time: PK lead_time_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "lead_time: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "lead_time: unique supplier_id+sku_id+location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "lead_time.lead_time_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "lead_time.lead_time_id matches ^LT-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "lead_time.supplier_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "lead_time.supplier_id matches ^SUP-\\d{4}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "lead_time.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "lead_time.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "lead_time.location_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "lead_time.location_id matches ^LOC-\\d{3}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "lead_time.lead_time_weeks not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "lead_time.lead_time_weeks in [1, 12]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "lead_time.lead_time_weeks is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "lead_time.effective_from not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "lead_time.effective_from matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "lead_time.effective_to not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "lead_time.effective_to matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "sku_substitute: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "sku_substitute: PK sku_id+substitute_sku_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "sku_substitute: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku_substitute.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "sku_substitute.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku_substitute.substitute_sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "sku_substitute.substitute_sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku_substitute.ratio not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "sku_substitute.ratio in [0.1, 10]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku_substitute.approved not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "sku_substitute.approved in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "sku_substitute.effective_from not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "sku_substitute.effective_from matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "bom: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "bom: PK parent_sku_id+component_sku_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "bom: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "bom.parent_sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "bom.parent_sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "bom.component_sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "bom.component_sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "bom.qty_per not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "bom.qty_per in [0.001, 1000]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "forecast_demand: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "forecast_demand: PK demand_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "forecast_demand: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "forecast_demand: unique sku_id+location_id+week",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "forecast_demand.demand_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "forecast_demand.demand_id matches ^DEM-SKU-\\d{6}-LOC-\\d{3}-2026W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "forecast_demand.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "forecast_demand.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "forecast_demand.location_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "forecast_demand.location_id matches ^LOC-\\d{3}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "forecast_demand.week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "forecast_demand.week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "forecast_demand.qty not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "forecast_demand.qty in [0, 1000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "forecast_demand.qty is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "forecast_demand.uom not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "forecast_demand.uom in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "forecast_demand.confidence not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "forecast_demand.confidence in [0.0, 1.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "inventory: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "inventory: PK inventory_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "inventory: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "inventory: unique sku_id+location_id+as_of_week",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "inventory.inventory_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "inventory.inventory_id matches ^INV-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "inventory.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "inventory.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "inventory.location_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "inventory.location_id matches ^LOC-\\d{3}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "inventory.as_of_week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "inventory.as_of_week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "inventory.on_hand_qty not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "inventory.on_hand_qty in [0, 1000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "inventory.on_hand_qty is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "inventory.uom not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "inventory.uom in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "purchase_order: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "purchase_order: PK po_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "purchase_order: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order.po_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "purchase_order.po_id matches ^PO-2026-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order.supplier_ref not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order.supplier_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "purchase_order.supplier_id matches ^SUP-\\d{4}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "purchase_order.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order.location_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "purchase_order.location_id matches ^LOC-\\d{3}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order.order_week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "purchase_order.order_week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order.promised_arrival_week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "purchase_order.promised_arrival_week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order.expected_arrival_week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "purchase_order.expected_arrival_week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order.qty not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "purchase_order.qty in [1, 1000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "purchase_order.qty is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order.uom not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "purchase_order.uom in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order.status not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "purchase_order.status in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "purchase_order_event: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "purchase_order_event: PK event_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "purchase_order_event: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "purchase_order_event: unique po_id+event_seq",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order_event.event_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "purchase_order_event.event_id matches ^POE-\\d{7}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order_event.po_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "purchase_order_event.po_id matches ^PO-2026-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order_event.event_seq not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "purchase_order_event.event_seq in [1, 100]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "purchase_order_event.event_seq is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order_event.event_week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "purchase_order_event.event_week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order_event.event_type not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "purchase_order_event.event_type in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "purchase_order_event.from_status in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order_event.to_status not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "purchase_order_event.to_status in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "purchase_order_event.delay_weeks not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "purchase_order_event.delay_weeks in [0, 12]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "purchase_order_event.delay_weeks is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "production_plan: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "production_plan: PK production_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "production_plan: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "production_plan: unique sku_id+location_id+week",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "production_plan.production_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "production_plan.production_id matches ^PP-2026-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "production_plan.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "production_plan.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "production_plan.location_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "production_plan.location_id matches ^LOC-\\d{3}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "production_plan.week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "production_plan.week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "production_plan.planned_qty not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "production_plan.planned_qty in [0, 1000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "production_plan.planned_qty is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "production_plan.capacity_qty not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "production_plan.capacity_qty in [0, 1000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "production_plan.capacity_qty is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "issue_log: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "issue_log: PK issue_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "issue_log: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "issue_log.issue_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "issue_log.issue_id matches ^ISS-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "issue_log.issue_type not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "issue_log.issue_type in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "issue_log.entity not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "issue_log.record_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "issue_log.action_taken not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "firm_receipt: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "firm_receipt: PK po_id+receipt_week unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "firm_receipt: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "firm_receipt.po_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "firm_receipt.po_id matches ^PO-2026-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "firm_receipt.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "firm_receipt.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "firm_receipt.location_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "firm_receipt.location_id matches ^LOC-\\d{3}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "firm_receipt.receipt_week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "firm_receipt.receipt_week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "firm_receipt.qty_base not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "firm_receipt.qty_base in [0, 1000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "dependent_demand: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "dependent_demand: PK production_id+component_sku_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "dependent_demand: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "dependent_demand.production_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "dependent_demand.production_id matches ^PP-2026-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "dependent_demand.component_sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "dependent_demand.component_sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "dependent_demand.location_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "dependent_demand.location_id matches ^LOC-\\d{3}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "dependent_demand.week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "dependent_demand.week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "dependent_demand.qty_base not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "dependent_demand.qty_base in [0, 1000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "planned_order: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "planned_order: PK planned_order_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "planned_order: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "planned_order.planned_order_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "planned_order.planned_order_id matches ^PLN-2026-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "planned_order.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "planned_order.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "planned_order.location_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "planned_order.location_id matches ^LOC-\\d{3}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "planned_order.supplier_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "planned_order.supplier_id matches ^SUP-\\d{4}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "planned_order.order_week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "planned_order.order_week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "planned_order.arrival_week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "planned_order.arrival_week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "planned_order.required_qty not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "planned_order.required_qty in [0, 1000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "planned_order.qty not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "planned_order.qty in [0, 1000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "planned_order.capped_by_capacity not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "planned_order.capped_by_capacity in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "pab: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "pab: PK sku_id+location_id+week unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "pab: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "pab.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "pab.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "pab.location_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "pab.location_id matches ^LOC-\\d{3}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "pab.week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "pab.week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "pab.in_firm_zone not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "pab.in_firm_zone in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "pab.opening not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "pab.firm_receipts not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "pab.firm_receipts in [0, 1000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "pab.production_receipts not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "pab.production_receipts in [0, 1000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "pab.planned_receipts not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "pab.planned_receipts in [0, 1000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "pab.independent_demand not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "pab.independent_demand in [0, 1000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "pab.dependent_demand not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "pab.dependent_demand in [0, 1000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "pab.closing not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "shortage: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "shortage: PK shortage_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "shortage: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage.shortage_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "shortage.shortage_id matches ^SHORT-2026-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage.sku_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "shortage.sku_id matches ^SKU-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage.location_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "shortage.location_id matches ^LOC-\\d{3}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage.demand_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "shortage.demand_id matches ^DEM-",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage.start_week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "shortage.start_week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage.end_week not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "shortage.end_week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage.duration_weeks not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "shortage.duration_weeks in [1, 52]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "shortage.duration_weeks is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage.peak_deficit not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "shortage.peak_deficit in [0, 1000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage.shortfall_value not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "shortage.shortfall_value in [0, 1000000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage.in_firm_zone not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "shortage.in_firm_zone in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage.priority_score not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "shortage.priority_score in [0, 1000000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage.priority_rank not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "shortage.priority_rank unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "shortage.priority_rank in [1, 1000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "shortage.priority_rank is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage.status not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "shortage.status in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "shortage_cause: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "shortage_cause: PK shortage_id+cause_code+evidence_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "shortage_cause: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage_cause.shortage_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "shortage_cause.shortage_id matches ^SHORT-2026-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage_cause.cause_code not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "shortage_cause.cause_code in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage_cause.evidence_entity not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage_cause.evidence_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "shortage_cause.detail not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "schema",
+      "check": "mitigation_option: columns match data dictionary",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "primary_keys",
+      "check": "mitigation_option: PK mitigation_id unique",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "duplicates",
+      "check": "mitigation_option: no fully duplicated rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "mitigation_option.mitigation_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "mitigation_option.mitigation_id matches ^MIT-SHORT-2026-\\d{6}-\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "mitigation_option.shortage_id not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "mitigation_option.shortage_id matches ^SHORT-2026-\\d{6}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "mitigation_option.mitigation_type not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "mitigation_option.mitigation_type in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "mitigation_option.qty not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "mitigation_option.qty in [0, 1000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "mitigation_option.arrival_week matches ^20(25|26)W\\d{2}$",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "mitigation_option.total_cost not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "mitigation_option.total_cost in [0, 1000000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "mitigation_option.units_covered not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "mitigation_option.units_covered in [0, 1000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "mitigation_option.fill_rate not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "mitigation_option.fill_rate in [0, 1]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "mitigation_option.cost_per_unit_covered in [0, 1000000000000.0]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "mitigation_option.weeks_recovered not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "ranges",
+      "check": "mitigation_option.weeks_recovered in [0, 52]",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "types",
+      "check": "mitigation_option.weeks_recovered is integer",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "mitigation_option.feasible not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "mitigation_option.feasible in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "required",
+      "check": "mitigation_option.recommended not empty",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "enums",
+      "check": "mitigation_option.recommended in allowed values",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "uom_conversion.sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "sku_location.sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "sku_location.location_id -> location.location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "sku_location.primary_supplier_id -> supplier.supplier_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "supplier_sku.supplier_id -> supplier.supplier_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "supplier_sku.sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "supplier_capacity.supplier_id -> supplier.supplier_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "supplier_capacity.sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "supplier_capacity.supplier_id+sku_id -> supplier_sku.supplier_id+sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "lead_time.supplier_id -> supplier.supplier_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "lead_time.sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "lead_time.location_id -> location.location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "sku_substitute.sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "sku_substitute.substitute_sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "bom.parent_sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "bom.component_sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "forecast_demand.sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "forecast_demand.location_id -> location.location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "forecast_demand.sku_id+location_id -> sku_location.sku_id+location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "inventory.sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "inventory.location_id -> location.location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "inventory.sku_id+location_id -> sku_location.sku_id+location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "purchase_order.supplier_id -> supplier.supplier_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "purchase_order.sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "purchase_order.location_id -> location.location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "purchase_order.supplier_id+sku_id -> supplier_sku.supplier_id+sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "purchase_order.sku_id+location_id -> sku_location.sku_id+location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "purchase_order_event.po_id -> purchase_order.po_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "production_plan.sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "production_plan.location_id -> location.location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "production_plan.sku_id+location_id -> sku_location.sku_id+location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "firm_receipt.po_id -> purchase_order.po_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "firm_receipt.sku_id+location_id -> sku_location.sku_id+location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "dependent_demand.production_id -> production_plan.production_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "dependent_demand.component_sku_id -> sku.sku_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "planned_order.supplier_id -> supplier.supplier_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "planned_order.sku_id+location_id -> sku_location.sku_id+location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "pab.sku_id+location_id -> sku_location.sku_id+location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "shortage.demand_id -> forecast_demand.demand_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "shortage.sku_id+location_id -> sku_location.sku_id+location_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "shortage_cause.shortage_id -> shortage.shortage_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "mitigation_option.shortage_id -> shortage.shortage_id",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "demand_id = DEM-<sku>-<location>-<week>",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "formats",
+      "check": "mitigation_id = MIT-<shortage_id>-NN",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "dates",
+      "check": "PO order_week <= as-of week",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "dates",
+      "check": "PO order_week < promised_arrival_week",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "dates",
+      "check": "PO promised <= expected arrival",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "dates",
+      "check": "supplier_sku effective_from <= effective_to",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "dates",
+      "check": "lead_time effective_from <= effective_to",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "dates",
+      "check": "shortage start_week <= end_week",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "dates",
+      "check": "shortage duration = end - start + 1",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "dates",
+      "check": "planned order placed no earlier than as-of week",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "dates",
+      "check": "inventory snapshot is the as-of week",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "lifecycle",
+      "check": "event_seq is 1..n per PO, no gaps",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "lifecycle",
+      "check": "first event is PLACED",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "lifecycle",
+      "check": "every transition is allowed",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "lifecycle",
+      "check": "from_status = previous to_status",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "lifecycle",
+      "check": "event weeks non-decreasing",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "lifecycle",
+      "check": "no event after as-of week",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "lifecycle",
+      "check": "delay_weeks > 0 only on DELAYED",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "PO.status = last event to_status",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "PO.expected_arrival = promised + sum(event delays)",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "lifecycle",
+      "check": "every PO has events",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "PAB: closing = opening + receipts + production + planned - demand",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "PAB: opening = previous week closing",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "PAB: 52 weeks per SKU-location",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "PAB covers every SKU-location",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "PAB week 1 opening = inventory on-hand (base units)",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "PAB independent_demand = forecast (converted; unit-mismatch rows = 0)",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "PAB firm_receipts = sum of firm_receipt rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "PAB planned_receipts = sum of planned_receipts rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "PAB dependent_demand = sum of dependent_demand rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "PAB production_receipts = min(planned, capacity)",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "shortages",
+      "check": "shortage = maximal run of negative closing weeks",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "peak_deficit = -min(closing) in run",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "shortages",
+      "check": "every negative PAB week belongs to a shortage",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "shortfall_value = peak_deficit x unit_cost",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "reconciliation",
+      "check": "priority_score = weight x value / start week",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "shortages",
+      "check": "priority ranks are 1..n",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "shortages",
+      "check": "every shortage has >= 1 explainable cause",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "foreign_keys",
+      "check": "every cause's evidence_id exists in its evidence table",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "mitigations",
+      "check": "units_covered <= peak_deficit",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "mitigations",
+      "check": "fill_rate = units_covered / peak_deficit",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "mitigations",
+      "check": "exactly one recommended option per shortage",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "mitigations",
+      "check": "recommended option is feasible",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "mitigations",
+      "check": "infeasible options carry a rejection_reason",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "mitigations",
+      "check": "every shortage has >= 2 options (incl. backorder baseline)",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "mitigations",
+      "check": "feasible SUBSTITUTE only with approved = Y",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "mitigations",
+      "check": "feasible ALT_SUPPLIER respects MOQ, lead time, capacity, window",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "mitigations",
+      "check": "feasible TRANSFER keeps donor PAB >= 0",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "planned_orders",
+      "check": "planned qty is 0 or >= MOQ",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "planned_orders",
+      "check": "planned qty per supplier-SKU-week <= capacity",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "labelled_anomalies",
+      "check": "INBOUND_DOUBLE_COUNTED: repeated supplier_ref",
+      "status": "PASS",
+      "violations": 0,
+      "note": "4 found in raw data, 4 labelled; 0 unlabelled, 0 labelled but absent",
+      "sample": []
+    },
+    {
+      "category": "labelled_anomalies",
+      "check": "UOM_MISMATCH: unit with no conversion",
+      "status": "PASS",
+      "violations": 0,
+      "note": "4 found in raw data, 4 labelled; 0 unlabelled, 0 labelled but absent",
+      "sample": []
+    },
+    {
+      "category": "labelled_anomalies",
+      "check": "LEAD_TIME_IGNORED: promised arrival < order + lead time",
+      "status": "PASS",
+      "violations": 0,
+      "note": "4 found in raw data, 4 labelled; 0 unlabelled, 0 labelled but absent",
+      "sample": []
+    },
+    {
+      "category": "labelled_anomalies",
+      "check": "SUPPLIER_CAPACITY_EXCEEDED: firm POs above weekly capacity",
+      "status": "PASS",
+      "violations": 0,
+      "note": "4 found in raw data, 4 labelled; 0 unlabelled, 0 labelled but absent",
+      "sample": []
+    },
+    {
+      "category": "labelled_anomalies",
+      "check": "SUBSTITUTE_NOT_APPROVED: unapproved substitute rows",
+      "status": "PASS",
+      "violations": 0,
+      "note": "4 found in raw data, 4 labelled; 0 unlabelled, 0 labelled but absent",
+      "sample": []
+    },
+    {
+      "category": "leakage",
+      "check": "planning engine never references ground_truth",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    },
+    {
+      "category": "leakage",
+      "check": "no ground-truth columns in input tables",
+      "status": "PASS",
+      "violations": 0,
+      "note": "",
+      "sample": []
+    }
+  ]
+}

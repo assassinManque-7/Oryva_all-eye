@@ -1,0 +1,100 @@
+{
+  "detection": {
+    "overall": {
+      "planted": 20,
+      "flagged": 20,
+      "true_positive": 20,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "by_type": {
+      "INBOUND_DOUBLE_COUNTED": {
+        "planted": 4,
+        "flagged": 4,
+        "true_positive": 4,
+        "false_positive": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "missed_ids": [],
+        "false_positive_ids": []
+      },
+      "SUBSTITUTE_NOT_APPROVED": {
+        "planted": 4,
+        "flagged": 4,
+        "true_positive": 4,
+        "false_positive": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "missed_ids": [],
+        "false_positive_ids": []
+      },
+      "SUPPLIER_CAPACITY_EXCEEDED": {
+        "planted": 4,
+        "flagged": 4,
+        "true_positive": 4,
+        "false_positive": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "missed_ids": [],
+        "false_positive_ids": []
+      },
+      "LEAD_TIME_IGNORED": {
+        "planted": 4,
+        "flagged": 4,
+        "true_positive": 4,
+        "false_positive": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "missed_ids": [],
+        "false_positive_ids": []
+      },
+      "UOM_MISMATCH": {
+        "planted": 4,
+        "flagged": 4,
+        "true_positive": 4,
+        "false_positive": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "missed_ids": [],
+        "false_positive_ids": []
+      }
+    }
+  },
+  "planning": {
+    "sku_locations": 154,
+    "sku_locations_with_shortage": 64,
+    "share_with_shortage": 0.4156,
+    "shortages": 98,
+    "shortages_in_firm_zone": 48,
+    "total_shortfall_value_inr": 12847132.26,
+    "avg_causes_per_shortage": 5.32,
+    "shortages_explained_pct": 100.0,
+    "cause_mix_shortages": {
+      "SUPPLIER_CONSTRAINED": 58,
+      "INSIDE_LEAD_TIME": 48,
+      "DEMAND_SPIKE": 28,
+      "SUPPLY_DELAY": 5,
+      "PRODUCTION_CONSTRAINED": 2,
+      "FORECAST_UNCERTAIN": 2,
+      "DATA_ISSUE": 1
+    },
+    "planned_orders": 3552,
+    "planned_orders_capped_pct": 11.49,
+    "mitigation_options": 311,
+    "feasible_options_pct": 66.56,
+    "recommended_mix": {
+      "ACCEPT_BACKORDER": 29,
+      "TRANSFER": 28,
+      "ALT_SUPPLIER": 26,
+      "EXPEDITE_PO": 13,
+      "SUBSTITUTE": 2
+    },
+    "units_recoverable_by_recommended_pct": 36.38,
+    "recommended_cost_inr": 5880969.74
+  }
+}

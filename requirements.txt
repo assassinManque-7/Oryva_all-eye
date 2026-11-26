@@ -1,0 +1,5 @@
+# Tested with Python 3.13. Byte-identical checksums are guaranteed for the same
+# seed AND the same library versions, so versions are pinned.
+numpy==2.5.3
+pandas==3.0.5
+pytest==9.1.1

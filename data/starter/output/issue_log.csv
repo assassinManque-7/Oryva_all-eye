@@ -1,0 +1,21 @@
+issue_id,issue_type,entity,record_id,related_ids,action_taken
+ISS-000001,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000029>SKU-000026,SKU-000029,blocked: never offered as a mitigation
+ISS-000002,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000039>SKU-000009,SKU-000039,blocked: never offered as a mitigation
+ISS-000003,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000048>SKU-000001,SKU-000048,blocked: never offered as a mitigation
+ISS-000004,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000049>SKU-000001,SKU-000049,blocked: never offered as a mitigation
+ISS-000005,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-000251,PO-2026-000147,excluded duplicate of same supplier_ref
+ISS-000006,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-000252,PO-2026-000159,excluded duplicate of same supplier_ref
+ISS-000007,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-000253,PO-2026-000167,excluded duplicate of same supplier_ref
+ISS-000008,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-000254,PO-2026-000192,excluded duplicate of same supplier_ref
+ISS-000009,UOM_MISMATCH,purchase_order,PO-2026-000116,SKU-000047,excluded: no conversion from PALLET for SKU-000047
+ISS-000010,UOM_MISMATCH,purchase_order,PO-2026-000232,SKU-000036,excluded: no conversion from PALLET for SKU-000036
+ISS-000011,LEAD_TIME_IGNORED,purchase_order,PO-2026-000100,LT-000064,promised 2026W01 < order + 6w lead time; moved to 2026W03
+ISS-000012,LEAD_TIME_IGNORED,purchase_order,PO-2026-000126,LT-000194,promised 2026W01 < order + 5w lead time; moved to 2026W03
+ISS-000013,LEAD_TIME_IGNORED,purchase_order,PO-2026-000220,LT-000249,promised 2026W02 < order + 5w lead time; moved to 2026W06
+ISS-000014,LEAD_TIME_IGNORED,purchase_order,PO-2026-000223,LT-000036,promised 2026W02 < order + 4w lead time; moved to 2026W05
+ISS-000015,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0001304,PO-2026-000255,firm POs 6609 > capacity 5228; overflow deferred
+ISS-000016,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0003279,PO-2026-000256,firm POs 3319 > capacity 2337; overflow deferred
+ISS-000017,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0003538,PO-2026-000257,firm POs 440 > capacity 309; overflow deferred
+ISS-000018,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0004737,PO-2026-000193;PO-2026-000258,firm POs 11409 > capacity 8537; overflow deferred
+ISS-000019,UOM_MISMATCH,forecast_demand,DEM-SKU-000027-LOC-005-2026W19,SKU-000027,excluded from PAB: no conversion from PALLET for SKU-000027
+ISS-000020,UOM_MISMATCH,forecast_demand,DEM-SKU-000044-LOC-002-2026W22,SKU-000044,excluded from PAB: no conversion from PALLET for SKU-000044

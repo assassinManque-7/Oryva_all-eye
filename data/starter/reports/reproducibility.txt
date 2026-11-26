@@ -1,0 +1,27 @@
+Reproducibility check: scale=starter seed=20261022
+file | rows_run_a | rows_run_b | sha256_run_a | match
+ground_truth/ground_truth.csv | 20 | 20 | 9a4d052660b8ae20f95dd7773c5211bc2c98edd934b34daffbe6a546dbb5e5aa | YES
+input/bom.csv | 12 | 12 | 4fb203478330a2d9e26862f55b8aa3268adafb94c1f3b848b6ba0d21e3a0d2c5 | YES
+input/forecast_demand.csv | 8008 | 8008 | c24c3b884ecf52bb0549cfe65d32b6c70b43d1432007a2973668f4644f0c0b25 | YES
+input/inventory.csv | 154 | 154 | ef357fa9ff39e72b768c8e911a2aa63e95c215df3ea4086930f0e8e093b5bc65 | YES
+input/lead_time.csv | 280 | 280 | a6a3abd15a880cc4c3de863d426599861997d8e6c6cd5a58cba66d992a17fd1f | YES
+input/location.csv | 6 | 6 | fd6c13e65ed3a31d8ad8256d836810b3c017d3268ea72fd33d6cc64251d34910 | YES
+input/production_plan.csv | 260 | 260 | b884fbd3ee77435f1ab7c689f3fddb61f278e9738e76ed9794f1439897fc295c | YES
+input/purchase_order.csv | 258 | 258 | 56b158ad695033be919291d26283a7cb1e3bec360c581a6816b6fced38e2bc52 | YES
+input/purchase_order_event.csv | 724 | 724 | cbcf487f829df4073a1cb901055b9b203bf416706778ceac734d3cb2de23e54f | YES
+input/sku.csv | 60 | 60 | 71664f1e58dbbea9c4c2e25bbd6a52b63afd07eebd4f8dcf6069c6aba03eb034 | YES
+input/sku_location.csv | 154 | 154 | 8379072de8b79165bb1bc64eafbc936c75b19f72630089bfb53ddc7c860fa90f | YES
+input/sku_substitute.csv | 7 | 7 | 7b72b31ee7d746371dfe40451169ab415ead1c8d272ffd7bb410d05d349ca9d2 | YES
+input/supplier.csv | 15 | 15 | 20aacc5b6a9eeabc921cc19dab7a4ab9d283873cc08222a91133e11ac0544190 | YES
+input/supplier_capacity.csv | 5356 | 5356 | 8095966a8868ef78eae87723ca613c996b57014da77b0cc067ccea59b3c324c8 | YES
+input/supplier_sku.csv | 103 | 103 | 68d425f47b244f2cb7f1b528244c295afede13d766c24f85d808513e39cb3001 | YES
+input/uom_conversion.csv | 120 | 120 | 7d5bbfc4a6a28808097f82957b0ee514a55a3f544adb17c4e19e857a5e230e65 | YES
+output/dependent_demand.csv | 624 | 624 | e14d14a52eaad87eefdeb245e8b7af1920b931f33b98a0cba5142e93065bf2e5 | YES
+output/firm_receipt.csv | 184 | 184 | 1ee4002151248f19c136e52b2640b99d30078e4c3f509659b4db9b5aa9cb91a3 | YES
+output/issue_log.csv | 20 | 20 | d93e0744f504b1f79f617f563118ad85852668950de3c71bdbd1b5dd7b5ed796 | YES
+output/mitigation_option.csv | 311 | 311 | 6423688d4a94696d3d345130176c2258d306f2f4c9e76d4a2f89ec72976fc59a | YES
+output/pab.csv | 8008 | 8008 | 0f9bd51902b7fedbfb9a3f630ab799efa8d3bcbecf2815e13a9ead5a49a5b92a | YES
+output/planned_order.csv | 3552 | 3552 | 0aacecd39d936383ccc6b24cc1ea2bd953a9be48bc0cf0565df0ddb2eb1dc340 | YES
+output/shortage.csv | 98 | 98 | 68fc015a62a02939df246fa1b4c5ca8ddc56c8944189a256577c53b6314fa036 | YES
+output/shortage_cause.csv | 521 | 521 | e9b6e27a083ff4e531ed140fc9bdb6bdc80b442505d7e072c5517e27b59c8f4d | YES
+RESULT: IDENTICAL

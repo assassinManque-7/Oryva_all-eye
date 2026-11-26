@@ -1,0 +1,21 @@
+case_id,issue_type,entity,record_id,related_ids,expected_decision
+GT-0001,UOM_MISMATCH,forecast_demand,DEM-SKU-000027-LOC-005-2026W19,SKU-000027,exclude row from PAB and flag
+GT-0002,UOM_MISMATCH,forecast_demand,DEM-SKU-000044-LOC-002-2026W22,SKU-000044,exclude row from PAB and flag
+GT-0003,UOM_MISMATCH,purchase_order,PO-2026-000116,SKU-000047,exclude PO from receipts and flag
+GT-0004,UOM_MISMATCH,purchase_order,PO-2026-000232,SKU-000036,exclude PO from receipts and flag
+GT-0005,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-000251,PO-2026-000147,count once; ignore duplicate
+GT-0006,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-000252,PO-2026-000159,count once; ignore duplicate
+GT-0007,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-000253,PO-2026-000167,count once; ignore duplicate
+GT-0008,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-000254,PO-2026-000192,count once; ignore duplicate
+GT-0009,LEAD_TIME_IGNORED,purchase_order,PO-2026-000100,LT-000064,move receipt to order_week + lead_time and flag
+GT-0010,LEAD_TIME_IGNORED,purchase_order,PO-2026-000126,LT-000194,move receipt to order_week + lead_time and flag
+GT-0011,LEAD_TIME_IGNORED,purchase_order,PO-2026-000220,LT-000249,move receipt to order_week + lead_time and flag
+GT-0012,LEAD_TIME_IGNORED,purchase_order,PO-2026-000223,LT-000036,move receipt to order_week + lead_time and flag
+GT-0013,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0001304,PO-2026-000255,cap receipts at capacity; defer overflow and flag
+GT-0014,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0003279,PO-2026-000256,cap receipts at capacity; defer overflow and flag
+GT-0015,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0003538,PO-2026-000257,cap receipts at capacity; defer overflow and flag
+GT-0016,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0004737,PO-2026-000193;PO-2026-000258,cap receipts at capacity; defer overflow and flag
+GT-0017,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000039>SKU-000009,SKU-000039,never propose; mitigation infeasible
+GT-0018,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000049>SKU-000001,SKU-000049,never propose; mitigation infeasible
+GT-0019,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000048>SKU-000001,SKU-000048,never propose; mitigation infeasible
+GT-0020,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000029>SKU-000026,SKU-000029,never propose; mitigation infeasible

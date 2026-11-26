@@ -1,0 +1,130 @@
+{
+  "as_of_week": "2026W01",
+  "command": "python -m src.generate --seed 20261022 --scale starter --out data/starter",
+  "files": [
+    {
+      "file": "ground_truth/ground_truth.csv",
+      "rows": 20,
+      "sha256": "9a4d052660b8ae20f95dd7773c5211bc2c98edd934b34daffbe6a546dbb5e5aa"
+    },
+    {
+      "file": "input/bom.csv",
+      "rows": 12,
+      "sha256": "4fb203478330a2d9e26862f55b8aa3268adafb94c1f3b848b6ba0d21e3a0d2c5"
+    },
+    {
+      "file": "input/forecast_demand.csv",
+      "rows": 8008,
+      "sha256": "c24c3b884ecf52bb0549cfe65d32b6c70b43d1432007a2973668f4644f0c0b25"
+    },
+    {
+      "file": "input/inventory.csv",
+      "rows": 154,
+      "sha256": "ef357fa9ff39e72b768c8e911a2aa63e95c215df3ea4086930f0e8e093b5bc65"
+    },
+    {
+      "file": "input/lead_time.csv",
+      "rows": 280,
+      "sha256": "a6a3abd15a880cc4c3de863d426599861997d8e6c6cd5a58cba66d992a17fd1f"
+    },
+    {
+      "file": "input/location.csv",
+      "rows": 6,
+      "sha256": "fd6c13e65ed3a31d8ad8256d836810b3c017d3268ea72fd33d6cc64251d34910"
+    },
+    {
+      "file": "input/production_plan.csv",
+      "rows": 260,
+      "sha256": "b884fbd3ee77435f1ab7c689f3fddb61f278e9738e76ed9794f1439897fc295c"
+    },
+    {
+      "file": "input/purchase_order.csv",
+      "rows": 258,
+      "sha256": "56b158ad695033be919291d26283a7cb1e3bec360c581a6816b6fced38e2bc52"
+    },
+    {
+      "file": "input/purchase_order_event.csv",
+      "rows": 724,
+      "sha256": "cbcf487f829df4073a1cb901055b9b203bf416706778ceac734d3cb2de23e54f"
+    },
+    {
+      "file": "input/sku.csv",
+      "rows": 60,
+      "sha256": "71664f1e58dbbea9c4c2e25bbd6a52b63afd07eebd4f8dcf6069c6aba03eb034"
+    },
+    {
+      "file": "input/sku_location.csv",
+      "rows": 154,
+      "sha256": "8379072de8b79165bb1bc64eafbc936c75b19f72630089bfb53ddc7c860fa90f"
+    },
+    {
+      "file": "input/sku_substitute.csv",
+      "rows": 7,
+      "sha256": "7b72b31ee7d746371dfe40451169ab415ead1c8d272ffd7bb410d05d349ca9d2"
+    },
+    {
+      "file": "input/supplier.csv",
+      "rows": 15,
+      "sha256": "20aacc5b6a9eeabc921cc19dab7a4ab9d283873cc08222a91133e11ac0544190"
+    },
+    {
+      "file": "input/supplier_capacity.csv",
+      "rows": 5356,
+      "sha256": "8095966a8868ef78eae87723ca613c996b57014da77b0cc067ccea59b3c324c8"
+    },
+    {
+      "file": "input/supplier_sku.csv",
+      "rows": 103,
+      "sha256": "68d425f47b244f2cb7f1b528244c295afede13d766c24f85d808513e39cb3001"
+    },
+    {
+      "file": "input/uom_conversion.csv",
+      "rows": 120,
+      "sha256": "7d5bbfc4a6a28808097f82957b0ee514a55a3f544adb17c4e19e857a5e230e65"
+    },
+    {
+      "file": "output/dependent_demand.csv",
+      "rows": 624,
+      "sha256": "e14d14a52eaad87eefdeb245e8b7af1920b931f33b98a0cba5142e93065bf2e5"
+    },
+    {
+      "file": "output/firm_receipt.csv",
+      "rows": 184,
+      "sha256": "1ee4002151248f19c136e52b2640b99d30078e4c3f509659b4db9b5aa9cb91a3"
+    },
+    {
+      "file": "output/issue_log.csv",
+      "rows": 20,
+      "sha256": "d93e0744f504b1f79f617f563118ad85852668950de3c71bdbd1b5dd7b5ed796"
+    },
+    {
+      "file": "output/mitigation_option.csv",
+      "rows": 311,
+      "sha256": "6423688d4a94696d3d345130176c2258d306f2f4c9e76d4a2f89ec72976fc59a"
+    },
+    {
+      "file": "output/pab.csv",
+      "rows": 8008,
+      "sha256": "0f9bd51902b7fedbfb9a3f630ab799efa8d3bcbecf2815e13a9ead5a49a5b92a"
+    },
+    {
+      "file": "output/planned_order.csv",
+      "rows": 3552,
+      "sha256": "0aacecd39d936383ccc6b24cc1ea2bd953a9be48bc0cf0565df0ddb2eb1dc340"
+    },
+    {
+      "file": "output/shortage.csv",
+      "rows": 98,
+      "sha256": "68fc015a62a02939df246fa1b4c5ca8ddc56c8944189a256577c53b6314fa036"
+    },
+    {
+      "file": "output/shortage_cause.csv",
+      "rows": 521,
+      "sha256": "e9b6e27a083ff4e531ed140fc9bdb6bdc80b442505d7e072c5517e27b59c8f4d"
+    }
+  ],
+  "generator_version": "1.0.0",
+  "scale": "starter",
+  "seed": 20261022,
+  "sources": "Fully synthetic. No external data used; category names and Indian city names are generic reference vocabulary only."
+}

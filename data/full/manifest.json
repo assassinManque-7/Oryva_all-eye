@@ -1,0 +1,90 @@
+{
+  "as_of_week": "2026W01",
+  "command": "python -m src.generate --seed 20261022 --scale full --out data/full",
+  "files": [
+    {
+      "file": "ground_truth/ground_truth.csv",
+      "rows": 100,
+      "sha256": "5cd64c156033db7df92f7e1bf2044df056332c2b2b394e09434978c0b706d972"
+    },
+    {
+      "file": "input/bom.csv.gz",
+      "rows": 904,
+      "sha256": "0dca93f9d31eb50d02711f016906b3a45b584167abe130b6b6ccc10677b79baa"
+    },
+    {
+      "file": "input/forecast_demand.csv.gz",
+      "rows": 609960,
+      "sha256": "431e3d805004869b04ecd36b221ee94282805e89cf8bc55f0d26d2e1c4ae1332"
+    },
+    {
+      "file": "input/inventory.csv.gz",
+      "rows": 11730,
+      "sha256": "4f961a99ff7defe4efe9a9bcbea3b17651e57333556546174d7366f10d0b6949"
+    },
+    {
+      "file": "input/lead_time.csv.gz",
+      "rows": 20367,
+      "sha256": "5358b8afd48788db3c6552c24ca70c0ac22a4942b7c428c6adf16720e85ccd0c"
+    },
+    {
+      "file": "input/location.csv.gz",
+      "rows": 50,
+      "sha256": "486d3644ba13e306e20b22f9469bd04a73e4ec40ddc950717e42f885a6c969ee"
+    },
+    {
+      "file": "input/production_plan.csv.gz",
+      "rows": 18824,
+      "sha256": "cd8418b0dd2b1cb4d87712ffcf23915bbae30fdbf3fcc1bcc7f8dbb126be31a4"
+    },
+    {
+      "file": "input/purchase_order.csv.gz",
+      "rows": 10040,
+      "sha256": "c4105009f98a1c5828777d680b1f503ae973163fc4caebff88b0aa1377ca6fb2"
+    },
+    {
+      "file": "input/purchase_order_event.csv.gz",
+      "rows": 29962,
+      "sha256": "f8c4ea4c940838d5e6d3a3c2c23c2a61b180e914dbf2e7981f45e7529a5d39b1"
+    },
+    {
+      "file": "input/sku.csv.gz",
+      "rows": 3000,
+      "sha256": "f733e3cced3c7702482b4bf4addc7383219b9cd390a7d111907e89b522d31bb4"
+    },
+    {
+      "file": "input/sku_location.csv.gz",
+      "rows": 11730,
+      "sha256": "72f22654b92fa8c7cfaba216f56bd6586e59ce878a6800fce55196c672c32093"
+    },
+    {
+      "file": "input/sku_substitute.csv.gz",
+      "rows": 182,
+      "sha256": "b34d8bb98eef71ee1a04d1282839c50d0a1edc1635cefb426978e67469f3db7c"
+    },
+    {
+      "file": "input/supplier.csv.gz",
+      "rows": 500,
+      "sha256": "f8352eb1812dde0862d1ab0356c7567f57294f576625221e8618393b43c7884e"
+    },
+    {
+      "file": "input/supplier_capacity.csv.gz",
+      "rows": 247572,
+      "sha256": "a1b3229fee9cc20146c119266d55a578765b4f0fed98ac91a699dd8599a0a954"
+    },
+    {
+      "file": "input/supplier_sku.csv.gz",
+      "rows": 4761,
+      "sha256": "5c54eed341e1b427a4d4b9cd8748679c85a2e6270f4183c0e54be11bf9755e4e"
+    },
+    {
+      "file": "input/uom_conversion.csv.gz",
+      "rows": 6000,
+      "sha256": "8e17ae1ecbbe9aee2b65a2654623308ed9ab75e66eac42847506e0b94c0e35c5"
+    }
+  ],
+  "generator_version": "1.0.0",
+  "scale": "full",
+  "seed": 20261022,
+  "sources": "Fully synthetic. No external data used; category names and Indian city names are generic reference vocabulary only."
+}

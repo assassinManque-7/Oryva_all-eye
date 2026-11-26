@@ -1,0 +1,7 @@
+location_id,location_name,location_type,region
+LOC-001,Pune Store,STORE,WEST
+LOC-002,Nashik Store,STORE,SOUTH
+LOC-003,Nagpur Dc,DC,WEST
+LOC-004,Indore Plant,PLANT,NORTH
+LOC-005,Bhopal Dc,DC,SOUTH
+LOC-006,Jaipur Store,STORE,SOUTH

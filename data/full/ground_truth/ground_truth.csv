@@ -1,0 +1,101 @@
+case_id,issue_type,entity,record_id,related_ids,expected_decision
+GT-0001,UOM_MISMATCH,forecast_demand,DEM-SKU-000450-LOC-002-2026W35,SKU-000450,exclude row from PAB and flag
+GT-0002,UOM_MISMATCH,forecast_demand,DEM-SKU-000489-LOC-002-2026W31,SKU-000489,exclude row from PAB and flag
+GT-0003,UOM_MISMATCH,forecast_demand,DEM-SKU-000514-LOC-039-2026W30,SKU-000514,exclude row from PAB and flag
+GT-0004,UOM_MISMATCH,forecast_demand,DEM-SKU-000641-LOC-041-2026W19,SKU-000641,exclude row from PAB and flag
+GT-0005,UOM_MISMATCH,forecast_demand,DEM-SKU-000949-LOC-049-2026W14,SKU-000949,exclude row from PAB and flag
+GT-0006,UOM_MISMATCH,forecast_demand,DEM-SKU-000967-LOC-013-2026W31,SKU-000967,exclude row from PAB and flag
+GT-0007,UOM_MISMATCH,forecast_demand,DEM-SKU-001344-LOC-026-2026W19,SKU-001344,exclude row from PAB and flag
+GT-0008,UOM_MISMATCH,forecast_demand,DEM-SKU-002706-LOC-014-2026W16,SKU-002706,exclude row from PAB and flag
+GT-0009,UOM_MISMATCH,forecast_demand,DEM-SKU-002719-LOC-023-2026W34,SKU-002719,exclude row from PAB and flag
+GT-0010,UOM_MISMATCH,forecast_demand,DEM-SKU-002974-LOC-036-2026W34,SKU-002974,exclude row from PAB and flag
+GT-0011,UOM_MISMATCH,purchase_order,PO-2026-008234,SKU-001879,exclude PO from receipts and flag
+GT-0012,UOM_MISMATCH,purchase_order,PO-2026-009934,SKU-002833,exclude PO from receipts and flag
+GT-0013,UOM_MISMATCH,purchase_order,PO-2026-005996,SKU-002619,exclude PO from receipts and flag
+GT-0014,UOM_MISMATCH,purchase_order,PO-2026-009567,SKU-001934,exclude PO from receipts and flag
+GT-0015,UOM_MISMATCH,purchase_order,PO-2026-006690,SKU-001198,exclude PO from receipts and flag
+GT-0016,UOM_MISMATCH,purchase_order,PO-2026-006061,SKU-002791,exclude PO from receipts and flag
+GT-0017,UOM_MISMATCH,purchase_order,PO-2026-006386,SKU-000570,exclude PO from receipts and flag
+GT-0018,UOM_MISMATCH,purchase_order,PO-2026-006852,SKU-001651,exclude PO from receipts and flag
+GT-0019,UOM_MISMATCH,purchase_order,PO-2026-006377,SKU-000544,exclude PO from receipts and flag
+GT-0020,UOM_MISMATCH,purchase_order,PO-2026-008892,SKU-000334,exclude PO from receipts and flag
+GT-0021,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010001,PO-2026-003884,count once; ignore duplicate
+GT-0022,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010002,PO-2026-003943,count once; ignore duplicate
+GT-0023,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010003,PO-2026-005024,count once; ignore duplicate
+GT-0024,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010004,PO-2026-005665,count once; ignore duplicate
+GT-0025,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010005,PO-2026-005739,count once; ignore duplicate
+GT-0026,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010006,PO-2026-005790,count once; ignore duplicate
+GT-0027,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010007,PO-2026-005908,count once; ignore duplicate
+GT-0028,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010008,PO-2026-006799,count once; ignore duplicate
+GT-0029,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010009,PO-2026-007256,count once; ignore duplicate
+GT-0030,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010010,PO-2026-007403,count once; ignore duplicate
+GT-0031,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010011,PO-2026-007970,count once; ignore duplicate
+GT-0032,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010012,PO-2026-008027,count once; ignore duplicate
+GT-0033,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010013,PO-2026-008049,count once; ignore duplicate
+GT-0034,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010014,PO-2026-008143,count once; ignore duplicate
+GT-0035,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010015,PO-2026-008312,count once; ignore duplicate
+GT-0036,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010016,PO-2026-008515,count once; ignore duplicate
+GT-0037,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010017,PO-2026-008627,count once; ignore duplicate
+GT-0038,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010018,PO-2026-008813,count once; ignore duplicate
+GT-0039,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010019,PO-2026-008858,count once; ignore duplicate
+GT-0040,INBOUND_DOUBLE_COUNTED,purchase_order,PO-2026-010020,PO-2026-009810,count once; ignore duplicate
+GT-0041,LEAD_TIME_IGNORED,purchase_order,PO-2026-004281,LT-012181,move receipt to order_week + lead_time and flag
+GT-0042,LEAD_TIME_IGNORED,purchase_order,PO-2026-005251,LT-008825,move receipt to order_week + lead_time and flag
+GT-0043,LEAD_TIME_IGNORED,purchase_order,PO-2026-005345,LT-017174,move receipt to order_week + lead_time and flag
+GT-0044,LEAD_TIME_IGNORED,purchase_order,PO-2026-005614,LT-015825,move receipt to order_week + lead_time and flag
+GT-0045,LEAD_TIME_IGNORED,purchase_order,PO-2026-005788,LT-005488,move receipt to order_week + lead_time and flag
+GT-0046,LEAD_TIME_IGNORED,purchase_order,PO-2026-005841,LT-020163,move receipt to order_week + lead_time and flag
+GT-0047,LEAD_TIME_IGNORED,purchase_order,PO-2026-007051,LT-008250,move receipt to order_week + lead_time and flag
+GT-0048,LEAD_TIME_IGNORED,purchase_order,PO-2026-007124,LT-014541,move receipt to order_week + lead_time and flag
+GT-0049,LEAD_TIME_IGNORED,purchase_order,PO-2026-007937,LT-007697,move receipt to order_week + lead_time and flag
+GT-0050,LEAD_TIME_IGNORED,purchase_order,PO-2026-008138,LT-011941,move receipt to order_week + lead_time and flag
+GT-0051,LEAD_TIME_IGNORED,purchase_order,PO-2026-008162,LT-014180,move receipt to order_week + lead_time and flag
+GT-0052,LEAD_TIME_IGNORED,purchase_order,PO-2026-008240,LT-000007,move receipt to order_week + lead_time and flag
+GT-0053,LEAD_TIME_IGNORED,purchase_order,PO-2026-009001,LT-008060,move receipt to order_week + lead_time and flag
+GT-0054,LEAD_TIME_IGNORED,purchase_order,PO-2026-009228,LT-008108,move receipt to order_week + lead_time and flag
+GT-0055,LEAD_TIME_IGNORED,purchase_order,PO-2026-009236,LT-019931,move receipt to order_week + lead_time and flag
+GT-0056,LEAD_TIME_IGNORED,purchase_order,PO-2026-009437,LT-012985,move receipt to order_week + lead_time and flag
+GT-0057,LEAD_TIME_IGNORED,purchase_order,PO-2026-009660,LT-016743,move receipt to order_week + lead_time and flag
+GT-0058,LEAD_TIME_IGNORED,purchase_order,PO-2026-009681,LT-018899,move receipt to order_week + lead_time and flag
+GT-0059,LEAD_TIME_IGNORED,purchase_order,PO-2026-009707,LT-017791,move receipt to order_week + lead_time and flag
+GT-0060,LEAD_TIME_IGNORED,purchase_order,PO-2026-009872,LT-018541,move receipt to order_week + lead_time and flag
+GT-0061,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0090118,PO-2026-010021,cap receipts at capacity; defer overflow and flag
+GT-0062,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0207484,PO-2026-010022,cap receipts at capacity; defer overflow and flag
+GT-0063,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0219546,PO-2026-010023,cap receipts at capacity; defer overflow and flag
+GT-0064,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0116534,PO-2026-010024,cap receipts at capacity; defer overflow and flag
+GT-0065,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0218664,PO-2026-010025,cap receipts at capacity; defer overflow and flag
+GT-0066,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0150908,PO-2026-010026,cap receipts at capacity; defer overflow and flag
+GT-0067,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0224642,PO-2026-010027,cap receipts at capacity; defer overflow and flag
+GT-0068,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0181535,PO-2026-010028,cap receipts at capacity; defer overflow and flag
+GT-0069,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0042799,PO-2026-004683;PO-2026-010029,cap receipts at capacity; defer overflow and flag
+GT-0070,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0132187,PO-2026-010030,cap receipts at capacity; defer overflow and flag
+GT-0071,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0089549,PO-2026-010031,cap receipts at capacity; defer overflow and flag
+GT-0072,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0135778,PO-2026-010032,cap receipts at capacity; defer overflow and flag
+GT-0073,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0008375,PO-2026-009918;PO-2026-010033,cap receipts at capacity; defer overflow and flag
+GT-0074,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0173423,PO-2026-010034,cap receipts at capacity; defer overflow and flag
+GT-0075,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0051170,PO-2026-002910;PO-2026-010035,cap receipts at capacity; defer overflow and flag
+GT-0076,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0093186,PO-2026-004256;PO-2026-010036,cap receipts at capacity; defer overflow and flag
+GT-0077,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0063550,PO-2026-010037,cap receipts at capacity; defer overflow and flag
+GT-0078,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0103642,PO-2026-010038,cap receipts at capacity; defer overflow and flag
+GT-0079,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0230727,PO-2026-007077;PO-2026-009674;PO-2026-010039,cap receipts at capacity; defer overflow and flag
+GT-0080,SUPPLIER_CAPACITY_EXCEEDED,supplier_capacity,CAP-0189492,PO-2026-010040,cap receipts at capacity; defer overflow and flag
+GT-0081,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-002566>SKU-000013,SKU-002566,never propose; mitigation infeasible
+GT-0082,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-001354>SKU-000022,SKU-001354,never propose; mitigation infeasible
+GT-0083,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000379>SKU-000043,SKU-000379,never propose; mitigation infeasible
+GT-0084,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-001044>SKU-000005,SKU-001044,never propose; mitigation infeasible
+GT-0085,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000852>SKU-000006,SKU-000852,never propose; mitigation infeasible
+GT-0086,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-002213>SKU-000031,SKU-002213,never propose; mitigation infeasible
+GT-0087,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000335>SKU-000001,SKU-000335,never propose; mitigation infeasible
+GT-0088,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-002424>SKU-000001,SKU-002424,never propose; mitigation infeasible
+GT-0089,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-001409>SKU-000010,SKU-001409,never propose; mitigation infeasible
+GT-0090,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-001692>SKU-000003,SKU-001692,never propose; mitigation infeasible
+GT-0091,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-002723>SKU-000003,SKU-002723,never propose; mitigation infeasible
+GT-0092,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000301>SKU-000009,SKU-000301,never propose; mitigation infeasible
+GT-0093,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-002886>SKU-000008,SKU-002886,never propose; mitigation infeasible
+GT-0094,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000153>SKU-000003,SKU-000153,never propose; mitigation infeasible
+GT-0095,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000018>SKU-000005,SKU-000018,never propose; mitigation infeasible
+GT-0096,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000907>SKU-000035,SKU-000907,never propose; mitigation infeasible
+GT-0097,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000324>SKU-000006,SKU-000324,never propose; mitigation infeasible
+GT-0098,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-001554>SKU-000086,SKU-001554,never propose; mitigation infeasible
+GT-0099,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-001062>SKU-000027,SKU-001062,never propose; mitigation infeasible
+GT-0100,SUBSTITUTE_NOT_APPROVED,sku_substitute,SKU-000986>SKU-000019,SKU-000986,never propose; mitigation infeasible

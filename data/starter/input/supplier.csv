@@ -1,0 +1,16 @@
+supplier_id,supplier_name,region,reliability_score
+SUP-0001,Green Agritech 1,NORTH,0.869
+SUP-0002,Prime Chem 2,EAST,0.881
+SUP-0003,Vasudha Industries 3,WEST,0.864
+SUP-0004,Bharat Inputs 4,EAST,0.913
+SUP-0005,Ganga Industries 5,NORTH,0.933
+SUP-0006,Delta Agritech 6,SOUTH,0.795
+SUP-0007,Ganga Polymers 7,WEST,0.987
+SUP-0008,Sun Chem 8,EAST,0.788
+SUP-0009,Krishi Chem 9,SOUTH,0.963
+SUP-0010,Green Industries 10,NORTH,0.817
+SUP-0011,Sun Polymers 11,SOUTH,0.971
+SUP-0012,Annapurna Agritech 12,SOUTH,0.754
+SUP-0013,Prime Industries 13,WEST,0.825
+SUP-0014,Bharat Traders 14,NORTH,0.98
+SUP-0015,Krishi Industries 15,WEST,0.61

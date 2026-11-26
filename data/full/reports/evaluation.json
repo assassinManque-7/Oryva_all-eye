@@ -1,0 +1,102 @@
+{
+  "detection": {
+    "overall": {
+      "planted": 100,
+      "flagged": 100,
+      "true_positive": 100,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "by_type": {
+      "INBOUND_DOUBLE_COUNTED": {
+        "planted": 20,
+        "flagged": 20,
+        "true_positive": 20,
+        "false_positive": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "missed_ids": [],
+        "false_positive_ids": []
+      },
+      "SUBSTITUTE_NOT_APPROVED": {
+        "planted": 20,
+        "flagged": 20,
+        "true_positive": 20,
+        "false_positive": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "missed_ids": [],
+        "false_positive_ids": []
+      },
+      "SUPPLIER_CAPACITY_EXCEEDED": {
+        "planted": 20,
+        "flagged": 20,
+        "true_positive": 20,
+        "false_positive": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "missed_ids": [],
+        "false_positive_ids": []
+      },
+      "LEAD_TIME_IGNORED": {
+        "planted": 20,
+        "flagged": 20,
+        "true_positive": 20,
+        "false_positive": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "missed_ids": [],
+        "false_positive_ids": []
+      },
+      "UOM_MISMATCH": {
+        "planted": 20,
+        "flagged": 20,
+        "true_positive": 20,
+        "false_positive": 0,
+        "missed": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "missed_ids": [],
+        "false_positive_ids": []
+      }
+    }
+  },
+  "planning": {
+    "sku_locations": 11730,
+    "sku_locations_with_shortage": 5090,
+    "share_with_shortage": 0.4339,
+    "shortages": 6493,
+    "shortages_in_firm_zone": 3996,
+    "total_shortfall_value_inr": 1230281780.08,
+    "avg_causes_per_shortage": 6.77,
+    "shortages_explained_pct": 100.0,
+    "cause_mix_shortages": {
+      "INSIDE_LEAD_TIME": 3996,
+      "SUPPLIER_CONSTRAINED": 3244,
+      "DEMAND_SPIKE": 2140,
+      "SUPPLY_DELAY": 383,
+      "PRODUCTION_CONSTRAINED": 215,
+      "FORECAST_UNCERTAIN": 65,
+      "DATA_ISSUE": 30,
+      "LOW_COVERAGE": 2
+    },
+    "planned_orders": 282568,
+    "planned_orders_capped_pct": 11.42,
+    "mitigation_options": 19437,
+    "feasible_options_pct": 73.54,
+    "recommended_mix": {
+      "TRANSFER": 2517,
+      "ALT_SUPPLIER": 1826,
+      "ACCEPT_BACKORDER": 1393,
+      "EXPEDITE_PO": 738,
+      "SUBSTITUTE": 18,
+      "INCREASE_PRODUCTION": 1
+    },
+    "units_recoverable_by_recommended_pct": 22.83,
+    "recommended_cost_inr": 362405087.66
+  }
+}
